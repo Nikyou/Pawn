@@ -488,6 +488,7 @@ Para mais informação nessa opção, veja o arquivo readme.]=],
 PawnLocal.TooltipParsing = {
 	["Agility"] = "^%+?# d?e? ?Agilidade$",
 	["AllResist"] = "^%+?# a todas as resistências$",
+	["AllResist2"] = "^UNUSED$",
 	["AllStats"] = "^%+?# em Todos os [aA]tributos$",
 	["Ap"] = "^%+?# d?e? ?Poder de [aA]taque$",
 	["Ap2"] = "^Equipado: %+# de Poder de Ataque%.$",
@@ -747,6 +748,12 @@ if PawnCore.IsForever then
 		["SpellDamageAndHealing"] = "^Equipar: aumenta em até # a cura realizada e em até # o dano causado para todos os feitiços e efeitos mágicos%.$",
 		["ShadowSpellDamage2"] = "^Equipar: aumenta em até # o dano causado por feitiços e efeitos de Sombra%.$",
 		["SpellDamage3"] = "^Equipar: aumenta em até # o dano causado e a cura realizada por feitiços e efeitos mágicos%.$",
+		["AllResist2"] = "^Equipado: Aumenta em # todas as resistências%.$",
+		["Ap3"] = "^Equipado: %+# de Poder de Ataque[,%.][^%.]*%.?$",
+		["BlockRating"] = "^Equipado: Aumenta em #%% sua chance de bloquear ataques com o escudo%.$",
+		["CritRating"] = "^Equipado: Aumenta em #%% sua chance de conseguir um acerto crítico%.$",
+		["SpellDamage6"] = "^Equipado: Aumenta em até # o dano causado e a cura realizada por todos os feitiços e efeitos mágicos%.$",
+		["SpellDamageAndHealing2"] = "^Equipado: Aumenta em até # a cura realizada e em até # o dano causado por todos os feitiços e efeitos mágicos%.$",
 	}
 
 	local Key, NewString

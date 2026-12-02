@@ -524,6 +524,7 @@ Para más información sobre éstas opciones, consulta el archivo leeme.]=],
 PawnLocal.TooltipParsing = {
 	["Agility"] = "^%+?# d?e? ?[Aa]gilidad$",
 	["AllResist"] = "^%+?# a todas las resistencias$",
+	["AllResist2"] = "^UNUSED$",
 	["AllStats"] = "^%+?# todas las estadísticas$",
 	["Ap"] = "^%+?# [Pp]oder de ataque$",
 	["Ap2"] = "^Equipar: Aumenta # p%. el poder de ataque%.$",
@@ -995,6 +996,11 @@ if GetLocale() == "esES" then
 			["SpellDamage3"] = "^Equipar: Aumenta hasta # p%. el daño infligido y la sanación realizada con hechizos y efectos mágicos%.$",
 			["SpellDamageAndHealing"] = "^Equipar: Aumenta hasta # p%. la sanación realizada y hasta # p%. el daño infligido con todos los hechizos y efectos mágicos%.$",
 			["SpellPenetrationForever"] = "^Equipar: Tus hechizos perforan # p%. de resistencia mágica%.$",
+			["AllResist2"] = "^Equipar: Aumenta # p%. todas las resistencias%.$",
+			["Ap3"] = "^Equipar: %+# p%. de poder de ataque, duplicado contra [^%.]+%.$",
+			["CritRating"] = "^Equipar: Aumenta un #%% tu probabilidad de conseguir un golpe crítico%.$",
+			["SpellDamage4"] = "^Equipar: Aumenta hasta # p%. el daño y la sanación de [^%.]-hechizos y efectos mágicos%.$",
+			["SpellDamageAndHealing2"] = "^Equipar: Aumenta hasta # p%. la sanación [^%.]- y hasta # p%. el daño que inflig[^%.]- todos los hechizos[ mágicos]- y efectos[ mágicos]-%.$",
 		}
 
 		local Key, NewString
@@ -1023,6 +1029,10 @@ elseif GetLocale() == "esMX" then
 			["ArcaneSpellDamage2"] = "^Equipar: Aumenta hasta # p%. el daño que infligen los efectos y hechizos Arcanos%.$",
 			["CritPercentCombined"] = "^Equipar: Mejora un #%% tu probabilidad de asestar un golpe crítico%.$",
 			["SpellDamageAndHealing"] = "^Equipar: Aumenta hasta # p%. la sanación realizada y hasta # p%. el daño que infligen todos los efectos y hechizos mágicos%.$",
+			["AllResist2"] = "^Equipar: Aumenta # p%. todas las resistencias%.$",
+			["Ap3"] = "^Equipar: %+# p%. de poder de ataque%.$",
+			["CritRating"] = "^Equipar: Mejora un #%% tu probabilidad de obtener un golpe crítico%.$",
+			["SpellDamageAndHealing2"] = "^Equipar: Aumenta hasta # p%. la sanación [^%.]- y hasta # p%. el daño que inflig[^%.]- todos los hechizos[ mágicos]- y efectos[ mágicos]-%.$",
 		}
 
 		local Key, NewString

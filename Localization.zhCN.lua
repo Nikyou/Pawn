@@ -474,6 +474,7 @@ Pawn插件默认已经参考AskMrRobot给所有职业的专精建立了标准评
 PawnLocal.TooltipParsing = {
 	["Agility"] = "^%+?# 敏捷$",
 	["AllResist"] = "^%+?# 所有抗性$",
+	["AllResist2"] = "^UNUSED$",
 	["AllStats"] = "^%+?# 所有属性$",
 	["Ap"] = "^%+?# 攻击强度$",
 	["Ap2"] = "^装备： ?%+# 攻击强度。$",
@@ -772,6 +773,10 @@ if PawnCore.IsForever then
 		["ShadowSpellDamage2"] = "^装备：使暗影法术和效果所造成的伤害提高最多#点。$",
 		["SpellDamageAndHealing"] = "^装备：使所有法术和魔法效果造成的治疗效果提高最多#点，伤害提高最多#点。$",
 		["SpellDamage3"] = "^装备：提高法术和魔法效果所造成的伤害和治疗效果，最多#点。$",
+		["AllResist2"] = "^装备： ?所有抗性提高#点。$",
+		["CritRating"] = "^装备： ?使你的爆击几率提高#%%。$",
+		["SpellDamage4"] = "^装备： ?使法术和魔法效果.-伤害...治疗.-提高最多#点。$",
+		["SpellDamageAndHealing2"] = "^装备： ?使.-法术和魔法效果的治疗提高最多#点，伤害提高最多#点。$",
 	}
 
 	local Key, NewString

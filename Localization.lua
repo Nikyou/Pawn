@@ -481,6 +481,7 @@ For more information on this setting, see the readme file.]=],
 PawnLocal.TooltipParsing = {
 	["Agility"] = "^%+?# Agility$",
 	["AllResist"] = "^%+?# to All Resistances$",
+	["AllResist2"] = "^UNUSED$",
 	["AllStats"] = "^%+?# [Aa]ll [Ss]tats$",
 	["Ap"] = "^%+?# Attack Power$",
 	["Ap2"] = "^Equip: %+# Attack Power%.$",
@@ -783,6 +784,20 @@ PawnLocal.Specs =
 		{ Name="Devourer", Icon=7455385, Role="DAMAGER" },
     },
 }
+
+if PawnCore.IsForever then
+	local TooltipParsing_Forever =
+	{
+		["AllResist2"] = "^Equip: Increases all Resistances by #%.$",
+		["Ap3"] = "^Equip: %+# Attack Power, doubled against [^%.]+%.$",
+		["SpellDamage5"] = "^Equip: Increases damage and healing done by up to # for all magical spells and effects%.$",
+	}
+
+	local Key, NewString
+	for Key, NewString in pairs(TooltipParsing_Forever) do
+		PawnLocal.TooltipParsing[Key] = NewString
+	end
+end
 
 end
 

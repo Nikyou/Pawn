@@ -462,6 +462,7 @@ Weitere Informationen zu dieser Einstellung findest du in der Readme-Datei.]=],
 PawnLocal.TooltipParsing = {
 	["Agility"] = "^%+?# Beweglichkeit$",
 	["AllResist"] = "^%+?# zu allen Widerstandsarten$",
+	["AllResist2"] = "^UNUSED$",
 	["AllStats"] = "^%+?# [Aa]lle [Ww]erte$",
 	["Ap"] = "^%+?# Angriffskraft$",
 	["Ap2"] = "^Anlegen: %+# Angriffskraft%.$",
@@ -720,6 +721,10 @@ if PawnCore.IsForever then
 		["NatureSpellDamage2"] = "^Anlegen: Erhöht den durch Naturzauber und %-effekte verursachten Schaden um bis zu #%.$",
 		["ShadowSpellDamage2"] = "^Anlegen: Erhöht den von Schattenzaubern und %-effekten verursachten Schaden um bis zu #%.$",
 		["SpellDamage3"] = "^Anlegen: Erhöht durch magische Zauber und Effekte verursachten Schaden und Heilung um bis zu #%.$",
+		["AllResist2"] = "^Anlegen: Erhöht alle Widerstände um # Magiewiderstand%.$",
+		["Ap3"] = "^Anlegen: %+# Angriffskraft, verdoppelt gegen [^%.]+%.$",
+		["SpellDamage6"] = "^Anlegen: Erhöht den durch sämtliche Zauber und magische Effekte verursachten Schaden und hervorgerufene Heilung um bis zu #%.$",
+		["SpellDamageAndHealing2"] = "^Anlegen: Erhöht durch [^%.]-Zauber und [^%.]-Effekte verursachte Heilung um bis zu # und den verursachten Schaden um bis zu #%.$",
 	}
 
 	local Key, NewString

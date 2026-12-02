@@ -58,6 +58,15 @@ PawnSeparatorIgnorePrefixes =
 	L.ChanceOnHit,
 }
 
+-- On WoW Forever, some equip lines have a second sentence after the stat, like "Equip: +14 Attack Power.  This effect is
+-- tripled in Forest and Grassland areas."  When Pawn doesn't understand a whole line, it tries the text up to each of these
+-- sentence breaks in turn.  It doesn't stop at the first one because some languages abbreviate words with a period ("15 ед.").
+PawnSentenceBreaks =
+{
+	". ",
+	"。",
+}
+
 -- This is a list of regular expression substitutions that Pawn performs to normalize stat names before running
 -- them through the normal gauntlet of expressions.
 PawnNormalizationRegexes =
@@ -327,6 +336,7 @@ PawnRegexes =
 	{L.ShadowResist, "ShadowResist"}, -- /pawn compare 12609
 	{L.ArcaneResist, "ArcaneResist"}, -- /pawn compare 12609
 	{L.AllResist, "ArcaneResist", 1, PawnMultipleStatsExtract, "FireResist", 1, PawnMultipleStatsExtract, "FrostResist", 1, PawnMultipleStatsExtract, "NatureResist", 1, PawnMultipleStatsExtract, "ShadowResist", 1, PawnMultipleStatsExtract }, -- Forever, /pawn compare 12609
+	{L.AllResist2, "ArcaneResist", 1, PawnMultipleStatsExtract, "FireResist", 1, PawnMultipleStatsExtract, "FrostResist", 1, PawnMultipleStatsExtract, "NatureResist", 1, PawnMultipleStatsExtract, "ShadowResist", 1, PawnMultipleStatsExtract }, -- Forever, /pawn compare 21568
 	{L.SpellDamage, "SpellDamage", 1, PawnMultipleStatsExtract, "Healing", 1, PawnMultipleStatsExtract}, -- /pawn compare item:20686::::::2159 ("of Sorcery" on Classic)
 	{L.SpellDamage2, "SpellDamage", 1, PawnMultipleStatsExtract, "Healing", 1, PawnMultipleStatsExtract}, -- /pawn compare 16947
 	{L.SpellDamage3, "SpellDamage", 1, PawnMultipleStatsExtract, "Healing", 1, PawnMultipleStatsExtract}, -- French on Classic uses two different wordings:  /pawn compare 20641 vs. /pawn compare 10041

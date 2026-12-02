@@ -2350,6 +2350,17 @@ function PawnGetStatsFromTooltip(TooltipName, DebugMessages)
                 UnknownLines = {}
             end
 
+			if not Understood and PawnCore.IsForever and Side == 1 and not ThisLineIsSocketBonus then
+				-- Forever has stats followed by a conditional bonus in a second sentence.  Count the stat, but still mark the line
+				-- as not understood, since the bonus isn't included.
+				if PawnLookForFirstSentence(RegexTable, Stats, CurrentParseText, CurrentDebugMessages) then
+					Understood = true
+					if CurrentDebugMessages then PawnDebugMessage(PawnCore.Color.Blue .. format(PawnLocal.DidntUnderstandMessage, PawnEscapeString(CurrentParseText))) end
+					HadUnknown = true
+					UnknownLines[CurrentParseText] = 1
+				end
+			end
+
 			if not Understood then
 				-- We don't understand this line.  Let's see if it's a complex stat.
 
@@ -2661,6 +2672,22 @@ function PawnLookForSingleStat(RegexTable, Stats, ThisString, DebugMessages)
 	end
 
 	return true
+end
+
+-- Looks for a stat in the first sentence of a line that has more than one, such as "Equip: +14 Attack Power.  This effect is
+-- tripled in Forest and Grassland areas."  Returns true if a stat was found, in which case it's been added to Stats.
+function PawnLookForFirstSentence(RegexTable, Stats, ThisString, DebugMessages)
+	local Length = strlen(ThisString)
+	for _, ThisBreak in ipairs(PawnSentenceBreaks) do
+		local Pos = 1
+		while true do
+			local BreakStart, BreakEnd = strfind(ThisString, ThisBreak, Pos, true)
+			if not BreakStart or BreakEnd >= Length then break end
+			if PawnLookForSingleStat(RegexTable, Stats, strsub(ThisString, 1, BreakEnd), DebugMessages) then return true end
+			Pos = BreakEnd + 1
+		end
+	end
+	return false
 end
 
 -- Gets the name of an item given a tooltip name, and the line on which the item appears.

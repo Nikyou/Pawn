@@ -498,6 +498,7 @@ WoW中所有的物件都有個ID，通常只有寫插件的人才需要這些資
 PawnLocal.TooltipParsing = {
 	["Agility"] = "^%+?#敏捷$",
 	["AllResist"] = "^%+?# 所有抗性$",
+	["AllResist2"] = "^UNUSED$",
 	["AllStats"] = "^%+?#所有屬性$",
 	["Ap"] = "^%+?#攻擊強度$",
 	["Ap2"] = "^裝備： %+#攻擊強度。$",
@@ -830,9 +831,9 @@ if PawnCore.IsForever then
 
 	local TooltipParsing_Forever =
 	{
-		["Ap2"] = "^裝備：%+#點攻擊強度。$",
+		["Ap2"] = "^裝備： ?%+#點攻擊強度。$",
 		["ArcaneSpellDamage2"] = "^裝備：使秘法法術和效果所造成的傷害最多提高#點。$",
-		["BlockPercent"] = "^裝備：使你用盾牌格擋攻擊的機率提高#%%。$",
+		["BlockPercent"] = "^裝備： ?使你用盾牌格擋攻擊的機率提高#%%。$",
 		["CritPercentCombined"] = "^裝備：使你造成致命一擊的機率提高#%%。$",
 		["DefenseSkill"] = "^裝備：防禦提高#點。$",
 		["DodgePercent"] = "^裝備：使你閃躲攻擊的機率提高#%%。$",
@@ -847,7 +848,11 @@ if PawnCore.IsForever then
 		["Rap"] = "^裝備：%+#點遠程攻擊強度。$",
 		["ShadowSpellDamage2"] = "^裝備：使暗影法術和效果所造成的傷害最多提高#點。$",
 		["SpellDamageAndHealing"] = "^裝備：使法術和魔法效果所造成的治療效果提高最多#點，法術傷害提高最多#點。$",
-		["SpellDamage3"] = "^裝備：使魔法法術和效果造成的傷害和治療效果最多提高#點。$",
+		["SpellDamage3"] = "^裝備： ?使魔法法術和效果造成的傷害和治療效果最多提高#點。$",
+		["AllResist2"] = "^裝備： ?所有抗性提高#點。$",
+		["Ap3"] = "^裝備： ?%+#點攻擊強度，此效果對.-加倍。$",
+		["SpellDamage6"] = "^裝備： ?魔法法術和效果造成的傷害和治療效果最多提高#點。$",
+		["SpellDamageAndHealingShort2"] = "^裝備： ?使所有魔法法術和效果.-造成的治療效果最多提高#點，傷害最多提高#點。$",
 	}
 
 	local Key, NewString

@@ -479,6 +479,7 @@ Per maggiori informazioni su questa impostazione, leggere il file di readme.]=],
 PawnLocal.TooltipParsing = {
 	["Agility"] = "^%+?# [Aa]gilità$",
 	["AllResist"] = "^UNUSED$",
+	["AllResist2"] = "^UNUSED$",
 	["AllStats"] = "^%+?# a tutti gli attributi$",
 	["Ap"] = "^%+?# [Pp]otenza d'attacco$",
 	["Ap2"] = "^Equipaggia: %+# Potenza d'Attacco%.$",

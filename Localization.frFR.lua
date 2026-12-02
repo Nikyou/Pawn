@@ -471,6 +471,7 @@ Cette commande ne peut etre défaite!]=],
 PawnLocal.TooltipParsing = {
 	["Agility"] = "^%+?# Agilité$",
 	["AllResist"] = "^%+?# à toutes les résistances$",
+	["AllResist2"] = "^UNUSED$",
 	["AllStats"] = "^%+?# à toutes les caractéristiques$",
 	["Ap"] = "^%+?# à la puissance d'attaque$",
 	["Ap2"] = "^E?\195?\137?quipé : %+# à la puissance d'attaque%.$",
@@ -779,6 +780,13 @@ if PawnCore.IsForever then
 		["ShadowSpellDamage2"] = "^Équipé : augmente les dégâts des sorts et effets magiques d’ombre d’un maximum de #%.$",
 		["SpellDamage3"] = "^Équipé : augmente les dégâts et les soins des sorts et effets magiques de # au maximum%.$",
 		["SpellDamageAndHealing"] = "^Équipé : augmente les soins d’un maximum de # et les dégâts d’un maximum de # pour tous les sorts et effets magiques%.$",
+		["AllResist2"] = "^E?\195?\137?quipé : Augmente toutes les résistances de #, plus [^%.]+%.$",
+		["Ap3"] = "^E?\195?\137?quipé : %+# [^%d]-puissance d’attaque[,%.][^%.]*%.?$",
+		["BlockRating"] = "^E?\195?\137?quipé : Augmente vos chances de bloquer les attaques avec un bouclier de #%%%.$",
+		["CritRating"] = "^E?\195?\137?quipé : Augmente vos chances de coup critique de #%%%.$",
+		["SpellDamage2"] = "^E?\195?\137?quipé : Augmente de # au maximum les dégâts et les soins produits par les sorts et effets magiques%.$",
+		["SpellDamage6"] = "^E?\195?\137?quipé : Augmente les dégâts infligés et les soins prodigués par les sorts et effets magiques de # au maximum%.$",
+		["SpellDamageAndHealing2"] = "^E?\195?\137?quipé : Augmente les soins prodigués d’un maximum de # et les dégâts infligés d’un maximum de # pour tous les sorts et effets magiques%.$",
 	}
 
 	local Key, NewString
