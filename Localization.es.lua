@@ -1027,6 +1027,7 @@ elseif GetLocale() == "esMX" then
 		{
 			["ArcaneSpellDamage2"] = "^Equipar: Aumenta hasta # p%. el daño que infligen los efectos y hechizos Arcanos%.$",
 			["CritPercentCombined"] = "^Equipar: Mejora un #%% tu probabilidad de asestar un golpe crítico%.$",
+			["HolySpellDamage2"] = "^Equipar: Aumenta hasta # p%. el daño que infligen los efectos y hechizos Sagrados%.$",
 			["SpellDamageAndHealing"] = "^Equipar: Aumenta hasta # p%. la sanación realizada y hasta # p%. el daño que infligen todos los efectos y hechizos mágicos%.$",
 			["AllResist2"] = "^Equipar: Aumenta # p%. todas las resistencias%.$",
 			["Ap3"] = "^Equipar: %+# p%. de poder de ataque%.$",
