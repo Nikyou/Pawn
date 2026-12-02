@@ -58,13 +58,16 @@ PawnSeparatorIgnorePrefixes =
 	L.ChanceOnHit,
 }
 
--- On WoW Forever, some equip lines have a second sentence after the stat, like "Equip: +14 Attack Power.  This effect is
--- tripled in Forest and Grassland areas."  When Pawn doesn't understand a whole line, it tries the text up to each of these
--- sentence breaks in turn.  It doesn't stop at the first one because some languages abbreviate words with a period ("15 ед.").
+-- On WoW Forever, some equip lines add a bonus after the stat, in a second sentence or after a comma: "Equip: +14 Attack
+-- Power.  This effect is tripled in Forest and Grassland areas." or "Equip: +12 Attack Power, doubled against Undead targets."
+-- When Pawn doesn't understand a whole line, it tries the text up to each of these breaks in turn, ending it like a sentence.
+-- It doesn't stop at the first one because some languages abbreviate words with a period ("15 ед.").
 PawnSentenceBreaks =
 {
-	". ",
-	"。",
+	{ ". ", "." },
+	{ "。", "。" },
+	{ ", ", "." },
+	{ "，", "。" },
 }
 
 -- This is a list of regular expression substitutions that Pawn performs to normalize stat names before running

@@ -2674,16 +2674,17 @@ function PawnLookForSingleStat(RegexTable, Stats, ThisString, DebugMessages)
 	return true
 end
 
--- Looks for a stat in the first sentence of a line that has more than one, such as "Equip: +14 Attack Power.  This effect is
--- tripled in Forest and Grassland areas."  Returns true if a stat was found, in which case it's been added to Stats.
+-- Looks for a stat at the start of a line that goes on after it, such as "Equip: +14 Attack Power.  This effect is tripled
+-- in Forest and Grassland areas."  Returns true if a stat was found, in which case it's been added to Stats.
 function PawnLookForFirstSentence(RegexTable, Stats, ThisString, DebugMessages)
 	local Length = strlen(ThisString)
-	for _, ThisBreak in ipairs(PawnSentenceBreaks) do
+	for _, Entry in ipairs(PawnSentenceBreaks) do
+		local ThisBreak, Ending = Entry[1], Entry[2]
 		local Pos = 1
 		while true do
 			local BreakStart, BreakEnd = strfind(ThisString, ThisBreak, Pos, true)
 			if not BreakStart or BreakEnd >= Length then break end
-			if PawnLookForSingleStat(RegexTable, Stats, strsub(ThisString, 1, BreakEnd), DebugMessages) then return true end
+			if PawnLookForSingleStat(RegexTable, Stats, strsub(ThisString, 1, BreakStart - 1) .. Ending, DebugMessages) then return true end
 			Pos = BreakEnd + 1
 		end
 	end

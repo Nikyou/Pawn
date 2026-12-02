@@ -789,7 +789,6 @@ if PawnCore.IsForever then
 	local TooltipParsing_Forever =
 	{
 		["AllResist2"] = "^Equip: Increases all Resistances by #%.$",
-		["Ap3"] = "^Equip: %+# Attack Power, doubled against [^%.]+%.$",
 		["SpellDamage5"] = "^Equip: Increases damage and healing done by up to # for all magical spells and effects%.$",
 	}
 

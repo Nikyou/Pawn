@@ -997,7 +997,6 @@ if GetLocale() == "esES" then
 			["SpellDamageAndHealing"] = "^Equipar: Aumenta hasta # p%. la sanación realizada y hasta # p%. el daño infligido con todos los hechizos y efectos mágicos%.$",
 			["SpellPenetrationForever"] = "^Equipar: Tus hechizos perforan # p%. de resistencia mágica%.$",
 			["AllResist2"] = "^Equipar: Aumenta # p%. todas las resistencias%.$",
-			["Ap3"] = "^Equipar: %+# p%. de poder de ataque, duplicado contra [^%.]+%.$",
 			["CritRating"] = "^Equipar: Aumenta un #%% tu probabilidad de conseguir un golpe crítico%.$",
 			["SpellDamage4"] = "^Equipar: Aumenta hasta # p%. el daño y la sanación de [^%.]-hechizos y efectos mágicos%.$",
 			["SpellDamageAndHealing2"] = "^Equipar: Aumenta hasta # p%. la sanación [^%.]- y hasta # p%. el daño que inflig[^%.]- todos los hechizos[ mágicos]- y efectos[ mágicos]-%.$",

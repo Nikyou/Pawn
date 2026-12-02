@@ -722,7 +722,6 @@ if PawnCore.IsForever then
 		["ShadowSpellDamage2"] = "^Anlegen: Erhöht den von Schattenzaubern und %-effekten verursachten Schaden um bis zu #%.$",
 		["SpellDamage3"] = "^Anlegen: Erhöht durch magische Zauber und Effekte verursachten Schaden und Heilung um bis zu #%.$",
 		["AllResist2"] = "^Anlegen: Erhöht alle Widerstände um # Magiewiderstand%.$",
-		["Ap3"] = "^Anlegen: %+# Angriffskraft, verdoppelt gegen [^%.]+%.$",
 		["SpellDamage6"] = "^Anlegen: Erhöht den durch sämtliche Zauber und magische Effekte verursachten Schaden und hervorgerufene Heilung um bis zu #%.$",
 		["SpellDamageAndHealing2"] = "^Anlegen: Erhöht durch [^%.]-Zauber und [^%.]-Effekte verursachte Heilung um bis zu # und den verursachten Schaden um bis zu #%.$",
 	}

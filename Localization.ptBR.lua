@@ -749,7 +749,7 @@ if PawnCore.IsForever then
 		["ShadowSpellDamage2"] = "^Equipar: aumenta em até # o dano causado por feitiços e efeitos de Sombra%.$",
 		["SpellDamage3"] = "^Equipar: aumenta em até # o dano causado e a cura realizada por feitiços e efeitos mágicos%.$",
 		["AllResist2"] = "^Equipado: Aumenta em # todas as resistências%.$",
-		["Ap3"] = "^Equipado: %+# de Poder de Ataque[,%.][^%.]*%.?$",
+		["Ap3"] = "^Equipado: %+# de Poder de Ataque%.$",
 		["BlockRating"] = "^Equipado: Aumenta em #%% sua chance de bloquear ataques com o escudo%.$",
 		["CritRating"] = "^Equipado: Aumenta em #%% sua chance de conseguir um acerto crítico%.$",
 		["SpellDamage6"] = "^Equipado: Aumenta em até # o dano causado e a cura realizada por todos os feitiços e efeitos mágicos%.$",
