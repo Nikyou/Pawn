@@ -714,7 +714,7 @@ end
 if PawnCore.IsForever then
 	local TooltipParsing_Forever =
 	{
-		["ArcaneSpellDamage2"] = "^Anlegen: Erhöht den von Arkanzaubern und -effekten verursachten Schaden um bis zu #%.$",
+		["ArcaneSpellDamage2"] = "^Anlegen: Erhöht den von Arkanzaubern und %-effekten verursachten Schaden um bis zu #%.$",
 		["FireSpellDamage2"] = "^Anlegen: Erhöht den durch Feuerzauber und %-effekte verursachten Schaden um bis zu #%.$",
 		["FrostSpellDamage2"] = "^Anlegen: Erhöht den durch Frostzauber und %-effekte verursachten Schaden um bis zu #%.$",
 		["HolySpellDamage2"] = "^Anlegen: Erhöht den von Heiligzaubern und %-effekten verursachten Schaden um bis zu #%.$",
