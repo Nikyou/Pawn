@@ -831,6 +831,7 @@ if PawnCore.IsForever then
 
 	local TooltipParsing_Forever =
 	{
+		["AllResist"] = "^%+?#點所有抗性$",
 		["Ap2"] = "^裝備： ?%+#點攻擊強度。$",
 		["ArcaneSpellDamage2"] = "^裝備：使秘法法術和效果所造成的傷害最多提高#點。$",
 		["BlockPercent"] = "^裝備： ?使你用盾牌格擋攻擊的機率提高#%%。$",
